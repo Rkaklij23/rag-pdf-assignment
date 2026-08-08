@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+qdrant_data/
+*.egg-info/
+.pytest_cache/
